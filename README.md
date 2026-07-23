@@ -70,7 +70,7 @@ pip install numpy pandas yfinance scikit-learn tensorflow matplotlib
 
 ## Usage
 
-Open and run `lstm_changed.ipynb` top to bottom (e.g. in Jupyter or Google Colab). The notebook will:
+Open and run `Prediction_Pipeline.ipynb` top to bottom (e.g. in Jupyter or Google Colab). The notebook will:
 
 1. Download and preprocess GOOGL and NKE data
 2. Build the LSTM model
