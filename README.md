@@ -84,5 +84,5 @@ Moghar, A., & Hamiche, M. (2020). Stock market prediction using LSTM recurrent n
 
 ## Notes / Limitations
 
-- Stock prices are notoriously difficult to predict, and a model that tracks price direction closely can still lose to the naive persistence baseline in RMSE terms — this is expected behavior for daily price data, not a bug.
+- Stock prices are notoriously difficult to predict, and a model that tracks price direction closely can still lose to the naive persistence baseline in RMSE terms - this is expected behavior for daily price data, not a bug.
 - This project is for educational/reproduction purposes only and is not intended as financial advice or a trading strategy.
