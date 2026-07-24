@@ -37,11 +37,11 @@ Input shape: `(50, 1)` — 50 time steps, 1 feature (opening price).
 
 ## Training
 
-The model is trained separately for each ticker across four epoch budgets (12, 20, 50, and 100), with early stopping monitored on the **validation set** to avoid data leakage into the test set. Patience scales with the epoch budget (5 for shorter runs, up to 30 for the 100-epoch run).
+The model is trained separately for each ticker across four epoch budgets (12, 20, 50, and 100), with early stopping monitored on the validation set to avoid data leakage into the test set. Patience scales with the epoch budget (5 for shorter runs, up to 30 for the 100-epoch run).
 
 ## Evaluation
 
-For each run, performance is reported as **test RMSE in real dollar terms** (after inverse-scaling the predictions) and compared against a **naive persistence baseline** — predicting tomorrow's price as simply today's price. This is a strong, well-known benchmark for daily stock data, so beating it is a meaningful signal, and the comparison is reported honestly either way.
+For each run, performance is reported as test RMSE in real dollar terms (after inverse-scaling the predictions) and compared against a naive persistence baseline -  predicting tomorrow's price as simply today's price. This is a strong, well-known benchmark for daily stock data, so beating it is a meaningful signal, and the comparison is reported honestly either way.
 
 A summary table (`results_df`) collects, for every run:
 
@@ -54,7 +54,7 @@ A summary table (`results_df`) collects, for every run:
 
 ## Requirements
 
-- Python 3
+- `Python 3`
 - `numpy`
 - `pandas`
 - `yfinance`
@@ -82,7 +82,4 @@ Open and run `Prediction_Pipeline.ipynb` top to bottom (e.g. in Jupyter or Googl
 
 Moghar, A., & Hamiche, M. (2020). Stock market prediction using LSTM recurrent neural network. *Procedia Computer Science, 170*, 1168–1173. https://doi.org/10.1016/j.procs.2020.03.049
 
-## Notes / Limitations
 
-- Stock prices are notoriously difficult to predict, and a model that tracks price direction closely can still lose to the naive persistence baseline in RMSE terms - this is expected behavior for daily price data, not a bug.
-- This project is for educational/reproduction purposes only and is not intended as financial advice or a trading strategy.
