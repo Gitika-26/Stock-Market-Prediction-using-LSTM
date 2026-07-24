@@ -1,4 +1,4 @@
-# Stock Market Prediction using LSTM's
+# Financial Time Series Forecasting using LSTM's
 
 A reproduction of the methodology from Moghar & Hamiche (2020), *"Stock market prediction using LSTM recurrent neural network"* (Procedia Computer Science, 170, 1168–1173), applied to Alphabet Inc. (GOOGL) and Nike, Inc. (NKE) daily opening prices.
 
